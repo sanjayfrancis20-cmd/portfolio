@@ -2,13 +2,22 @@ import React, { useState } from 'react';
 
 const PROJECTS = [
   {
-    title: 'Bellcorp Expense',
-    meta: 'React, Vite, Node.js, Express, Tailwind CSS',
-    tags: ['React', 'Full-Stack', 'Vite'],
+    title: 'User Directory',
+    meta: 'React, Vite, Recharts, Tailwind CSS',
+    tags: ['React', 'Vite', 'Dashboard'],
     category: 'react fullstack',
-    thumb: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=1200&auto=format&fit=crop',
-    live: 'https://bellcorp-two.vercel.app',
-    code: 'https://github.com/sanjayfrancis20-cmd/bellcorp.git'
+    thumb: '/user-directory-thumb.png',
+    live: 'https://user-dusky-one.vercel.app/',
+    code: 'https://github.com/sanjayfrancis20-cmd/user.git'
+  },
+  {
+    title: 'Expense Tracker',
+    meta: 'React, CSS, Responsive',
+    tags: ['React', 'Finance', 'Responsive'],
+    category: 'react',
+    thumb: '/expense-tracker-thumb.png',
+    live: 'https://money-tracker-phi-sable.vercel.app/',
+    code: 'https://github.com/sanjayfrancis20-cmd/expense-tracker.git'
   },
   {
     title: 'E-commerce Storefront',

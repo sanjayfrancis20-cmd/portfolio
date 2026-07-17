@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
 
 const PROJECTS = [
+  {title:'User Directory', meta:'React, Vite, Recharts, Tailwind CSS', tags:['React','Vite','Dashboard'], category:'react fullstack', thumb:'/user-directory-thumb.png', live:'https://user-dusky-one.vercel.app/', code:'https://github.com/sanjayfrancis20-cmd/user.git'},
+  {title:'Expense Tracker', meta:'React, CSS, Responsive', tags:['React','Finance','Responsive'], category:'react', thumb:'/expense-tracker-thumb.png', live:'https://money-tracker-phi-sable.vercel.app/', code:'https://github.com/sanjayfrancis20-cmd/expense-tracker.git'},
   {title:'Tourist Trip', meta:'Next.js, React, Tailwind CSS, Gemini AI', tags:['React','Next.js','AI'], category:'react fullstack', thumb:'https://images.unsplash.com/photo-1488646953014-85cb44e25828?q=80&w=1200&auto=format&fit=crop', live:'https://frontend-seven-gamma-zrpd155egw.vercel.app', code:'https://github.com/sanjayfrancis20-cmd/travell-trip.git'},
-  {title:'Bellcorp Expense', meta:'React, Vite, Node.js, Express, Tailwind CSS', tags:['React','Full-Stack','Vite'], category:'react fullstack', thumb:'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=1200&auto=format&fit=crop', live:'https://bellcorp-two.vercel.app', code:'https://github.com/sanjayfrancis20-cmd/bellcorp.git'},
   {title:'E-commerce Storefront', meta:'React, React Router, Context, Stripe', tags:['React','Full-Stack'], category:'react fullstack', thumb:'/ecommerce-thumb.png', live:'https://ecommerce-lime-six-67.vercel.app', code:'https://github.com/sanjayfrancis20-cmd/ecommerce'},
   {title:'Party Menu', meta:'HTML, CSS, JavaScript, Responsive', tags:['HTML','CSS','Responsive'], category:'ui html css', thumb:'/menu-thumb.png', live:'https://menu-sand-two.vercel.app', code:'https://github.com/sanjayfrancis20-cmd/menu.git'}
 ];

@@ -1,6 +1,16 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
+import { API_URL } from '../config';
 
-const PROJECTS = [
+const DEFAULT_PROJECTS = [
+  {
+    title: 'Zoho Employee Portal',
+    meta: 'Next.js, React, Zoho One API, RBAC, Tailwind CSS',
+    tags: ['Next.js', 'Zoho API', 'RBAC', 'Full-Stack'],
+    category: 'react node fullstack',
+    thumb: '/zoho-thumb.png',
+    live: 'https://zoho-alpha.vercel.app/',
+    code: 'https://github.com/sanjayfrancis20-cmd/zoho.git'
+  },
   {
     title: 'User Directory',
     meta: 'React, Vite, Recharts, Tailwind CSS',
@@ -42,7 +52,23 @@ const PROJECTS = [
 const FILTERS = ['all', 'react', 'node', 'fullstack', 'ui'];
 
 export default function Projects() {
+  const [projects, setProjects] = useState(DEFAULT_PROJECTS);
   const [filter, setFilter] = useState('all');
+
+  useEffect(() => {
+    fetch(`${API_URL}/projects`)
+      .then((res) => {
+        if (!res.ok) throw new Error('API Error');
+        return res.json();
+      })
+      .then((data) => {
+        if (Array.isArray(data) && data.length > 0) {
+          setProjects(data);
+        }
+      })
+      .catch((err) => console.log('Projects content fetch fallback:', err));
+  }, []);
+
   return (
     <section id="portfolio" className="section">
       <div className="bg-container">
@@ -56,7 +82,7 @@ export default function Projects() {
         </div>
 
         <div className="portfolio-grid" id="portfolio-grid">
-          {PROJECTS.filter(p => filter === 'all' || p.category.split(/\s+/).includes(filter)).map(p => (
+          {projects.filter(p => filter === 'all' || p.category.split(/\s+/).includes(filter)).map(p => (
             <article key={p.title} className="project-card" data-category={p.category}>
               <img className="project-thumb" src={p.thumb} alt={p.title} />
               <div className="project-body">
